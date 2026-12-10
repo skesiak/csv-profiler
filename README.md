@@ -1,16 +1,22 @@
+> A university project from an advanced Python course: a CSV profiler that
+> compares sequential, threaded and multi-process runs and measures the effect
+> of the GIL. The test data in `data/samples/` comes from my
+> [polish-vehicle-registrations-pipeline](https://github.com/skesiak/polish-vehicle-registrations-pipeline)
+> project; the full export used for the timing needs that project's database.
+> The description below is the original one, in Polish.
+
 # Profiler plików CSV
 
 Narzędzie, które przechodzi po plikach CSV i liczy, co w nich jest: ile
 wierszy, ile pustych wartości w każdej kolumnie, ile wartości unikalnych.
-Sprawdza przy okazji formaty i mierzy, ile zajmuje ta sama praca wykonana
+Sprawdza formaty plików i mierzy, ile zajmuje ta sama praca wykonana
 sekwencyjnie, na wątkach i na procesach.
 
 Profiler Leży w repozytorium mojego prywatnego projektu analitycznego
 `polish-fleet-pipeline` i profiluje jego dane: 3,21 mln rejestracji
 pojazdów z CEPiK, wyeksportowanych z bazy pipeline'u do szesnastu plików
 CSV, po jednym na województwo, razem 534 MB. Pomiar zrównoleglenia jest
-więc zrobiony na prawdziwych danych i na prawdziwym rozkładzie rozmiarów,
-gdzie jeden plik jest dziesięć razy większy od najmniejszego.
+więc zrobiony na prawdziwych danych.
 
 ## Uruchomienie
 
