@@ -12,11 +12,12 @@ wierszy, ile pustych wartości w każdej kolumnie, ile wartości unikalnych.
 Sprawdza formaty plików i mierzy, ile zajmuje ta sama praca wykonana
 sekwencyjnie, na wątkach i na procesach.
 
-Profiler Leży w repozytorium mojego prywatnego projektu analitycznego
-`polish-fleet-pipeline` i profiluje jego dane: 3,21 mln rejestracji
-pojazdów z CEPiK, wyeksportowanych z bazy pipeline'u do szesnastu plików
-CSV, po jednym na województwo, razem 534 MB. Pomiar zrównoleglenia jest
-więc zrobiony na prawdziwych danych.
+Profiler działa na danych z mojego projektu
+[polish-vehicle-registrations-pipeline](https://github.com/skesiak/polish-vehicle-registrations-pipeline):
+3,21 mln rejestracji pojazdów z CEPiK, wyeksportowanych z bazy do szesnastu
+plików CSV, po jednym na województwo, razem 534 MB. Pomiar zrównoleglenia jest
+więc zrobiony na prawdziwych danych. W repozytorium są tylko próbki po 1000
+wierszy na plik (`data/samples/`).
 
 ## Uruchomienie
 
